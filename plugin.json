@@ -1,0 +1,17 @@
+{
+  "name": "codex-orchestrator",
+  "displayName": "Codex Orchestrator",
+  "version": "1.2.0",
+  "author": {
+    "name": "mianmiansiyuandao",
+    "url": "https://github.com/mianmiansiyuandao"
+  },
+  "homepage": "https://github.com/mianmiansiyuandao/codex-orchestrator",
+  "repository": "https://github.com/mianmiansiyuandao/codex-orchestrator",
+  "description": "Zero-dependency cross-platform MCP bridge and orchestration workflow that lets Antigravity delegate coding, multi-round fixes, and independent code reviews to your local OpenAI Codex CLI.",
+  "suggestedPrompts": [
+    "Design the implementation plan, delegate coding to Codex, and verify the diff and tests",
+    "Split this task into scoped subtasks for Codex and review every change before finishing",
+    "Run an independent Codex code review on my uncommitted git changes"
+  ]
+}

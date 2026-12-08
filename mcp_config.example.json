@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "codex-orchestrator": {
+      "command": "python3",
+      "args": [
+        "-u",
+        "<PLUGIN_DIR>/scripts/codex_mcp_server.py"
+      ],
+      "env": {
+        "CODEX_BIN": "<CODEX_BIN>",
+        "CODEX_DEFAULT_MODEL": "",
+        "CODEX_STRONG_MODEL": ""
+      }
+    }
+  }
+}
